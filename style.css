@@ -1,0 +1,27 @@
+.doira {
+    border: 2px solid blue;
+    width: 50%;
+    border-radius: 20px;
+}
+
+.link {
+    text-align: center;
+    font-size: 50px;
+}
+
+
+.center {
+    text-align: center;
+    font-size: 40px;
+}
+
+.ranglar{
+    border-radius: 5px;
+    background-color: rgba(255, 0, 0, 0.368);
+    text-align: start;
+    color: #fff;
+}
+
+.qalin{
+    font-weight: bolder;
+}
